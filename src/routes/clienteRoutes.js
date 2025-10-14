@@ -8,4 +8,5 @@ router.get("/cliente", clienteController.listarTodos);
 // POST /cliente -> Criar um novo cliente
 router.post("/cliente", clienteController.criarCliente);
 
+//exportará o clienteRoutes
 module.exports = {clienteRoutes: router};

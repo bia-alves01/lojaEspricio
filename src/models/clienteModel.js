@@ -1,5 +1,6 @@
 const {sql, getConnection } = require('../config/db');
 
+//cria um nome cleinte
 const clienteModel = {
     buscarTodos: async ()=>{
         try {
@@ -15,6 +16,7 @@ const clienteModel = {
         }
     },
 
+    //Adicionar o cliente  
     inserirCliente: async (nomeCliente, cpfCliente)=>{
         try {
             const pool = await getConnection();

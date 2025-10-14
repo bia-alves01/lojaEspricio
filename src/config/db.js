@@ -1,5 +1,6 @@
 const sql = require("mssql");
 
+//O banco de dados que fará a conexão
 const config = {
     user: 'sa',
     password: '123456789',
@@ -11,6 +12,7 @@ const config = {
     }
 }
 
+//Conectar o vsCode com o SQL 
 async function getConnection(){
     try {
         

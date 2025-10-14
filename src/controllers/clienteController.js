@@ -1,5 +1,6 @@
 const {clienteModel} = require("../models/clienteModel");
 
+//Listar os clientes ja existentes
 const clienteController = {
     listarTodos: async (req, res)=>{
         try {
@@ -14,6 +15,7 @@ const clienteController = {
         }
     },
 
+    //Criar um cliente pelo body do "insomia"
     criarCliente: async (req, res)=>{
         try {
             const {nomeCliente, cpfCliente} = req.body;
